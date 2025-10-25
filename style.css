@@ -1,0 +1,294 @@
+/* --- CSS Variables (Palette) --- */
+:root {
+    /* COLOR PALETTE: Forest green & ivory */
+    --ivory: #f8f6f1;
+    --forest-green: #225740;
+    --dark-text: #333333;
+    --light-gray: #e0e0e0;
+    
+    /* TYPOGRAPHY: Elegant serif */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lora', serif;
+}
+
+/* --- Global Styles & Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    font-weight: 400;
+    line-height: 1.7;
+    background-color: var(--ivory);
+    color: var(--dark-text);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: var(--forest-green);
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--dark-text);
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--forest-green);
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* --- Header & Navigation --- */
+.header {
+    background-color: var(--ivory);
+    border-bottom: 2px solid var(--forest-green);
+    padding: 1.5rem 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid var(--forest-green);
+}
+
+/* --- CTA Button --- */
+.cta-button {
+    display: inline-block;
+    background-color: var(--forest-green);
+    color: var(--ivory);
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: var(--font-body);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #3a8a65; /* A slightly lighter green */
+}
+
+/* --- Hero Section (Home Page) --- */
+.hero {
+    padding: 4rem 0;
+}
+
+.hero-container {
+    /* LAYOUT: Split hero */
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hero-content {
+    flex: 1; /* Takes up 50% */
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.hero-books {
+    flex: 1; /* Takes up 50% */
+}
+
+.featured-book-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.book-cover-placeholder {
+    height: 200px;
+    background-color: var(--light-gray);
+    border: 5px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* --- General Page Header --- */
+.page-header {
+    background-color: #e9e5db; /* A darker ivory/light gray */
+    padding: 3rem 0;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-header h2 {
+    font-size: 2.8rem;
+}
+.page-header .subtitle {
+    font-size: 1.1rem;
+    color: var(--dark-text);
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+}
+
+
+/* --- Shop Grid (Shop Page) --- */
+.shop-grid .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding-bottom: 4rem;
+}
+
+.book-item {
+    text-align: center;
+}
+
+.book-cover-placeholder-large {
+    height: 350px;
+    background-color: var(--light-gray);
+    border: 5px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 1rem;
+}
+
+.book-item h3 {
+    font-size: 1.5rem;
+    color: var(--dark-text);
+}
+
+.book-item p {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--dark-text);
+}
+
+/* --- Blog List (Blog Page) --- */
+.blog-list .container {
+    max-width: 800px;
+    padding-bottom: 4rem;
+}
+
+.blog-post {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.blog-post h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.blog-post .post-excerpt {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.read-more {
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* --- Contact Form (Contact Page) --- */
+.contact-form .container {
+    max-width: 700px;
+    padding-bottom: 4rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: var(--font-body);
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--light-gray);
+    background-color: #fff;
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--forest-green);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--forest-green);
+    color: var(--ivory);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+    }
+    
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+}
